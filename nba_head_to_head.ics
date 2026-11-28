@@ -538,7 +538,7 @@ UID:401910478@nba-h2h-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Head-to-Head Contender Matchup: Toronto Raptors vs San Antonio Spurs
-DTSTART:20261204T010000Z
+DTSTART:20261203T010000Z
 SUMMARY:🏀 Toronto Raptors @ San Antonio Spurs
 UID:401910088@nba-h2h-calendar
 END:VEVENT
@@ -721,6 +721,12 @@ DESCRIPTION:Head-to-Head Contender Matchup: Portland Trail Blazers vs Los Angele
 DTSTART:20261028T030000Z
 SUMMARY:🏀 Portland Trail Blazers @ Los Angeles Lakers
 UID:401909880@nba-h2h-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Head-to-Head Contender Matchup: Los Angeles Lakers vs Oklahoma City Thunder
+DTSTART:20261207T000000Z
+SUMMARY:🏀 Los Angeles Lakers @ Oklahoma City Thunder
+UID:401937101@nba-h2h-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Head-to-Head Contender Matchup: Houston Rockets vs Toronto Raptors
@@ -1173,16 +1179,22 @@ SUMMARY:🏀 Oklahoma City Thunder @ Minnesota Timberwolves
 UID:401909100@nba-h2h-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Head-to-Head Contender Matchup: Toronto Raptors vs New York Knicks
-DTSTART:20270121T003000Z
-SUMMARY:🏀 Toronto Raptors @ New York Knicks
-UID:401910378@nba-h2h-calendar
+DESCRIPTION:Head-to-Head Contender Matchup: San Antonio Spurs vs Dallas Mavericks
+DTSTART:20261205T023000Z
+SUMMARY:🏀 San Antonio Spurs @ Dallas Mavericks
+UID:401909451@nba-h2h-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Head-to-Head Contender Matchup: Toronto Raptors vs Houston Rockets
 DTSTART:20261202T013000Z
 SUMMARY:🏀 Toronto Raptors @ Houston Rockets
 UID:401910072@nba-h2h-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Head-to-Head Contender Matchup: Toronto Raptors vs New York Knicks
+DTSTART:20270121T003000Z
+SUMMARY:🏀 Toronto Raptors @ New York Knicks
+UID:401910378@nba-h2h-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Head-to-Head Contender Matchup: Minnesota Timberwolves vs Portland Trail Blazers
