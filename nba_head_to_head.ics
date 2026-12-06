@@ -663,6 +663,12 @@ SUMMARY:🏀 Philadelphia 76ers @ San Antonio Spurs
 UID:401910707@nba-h2h-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Head-to-Head Contender Matchup: Portland Trail Blazers vs Dallas Mavericks
+DTSTART:20261211T010000Z
+SUMMARY:🏀 Portland Trail Blazers @ Dallas Mavericks
+UID:401938765@nba-h2h-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Head-to-Head Contender Matchup: San Antonio Spurs vs Portland Trail Blazers
 DTSTART:20261126T030000Z
 SUMMARY:🏀 San Antonio Spurs @ Portland Trail Blazers
