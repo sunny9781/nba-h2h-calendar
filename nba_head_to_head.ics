@@ -27,6 +27,12 @@ SUMMARY:🏀 San Antonio Spurs @ Oklahoma City Thunder
 UID:401910551@nba-h2h-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Head-to-Head Contender Matchup: San Antonio Spurs vs Boston Celtics
+DTSTART:20261212T010000Z
+SUMMARY:🏀 San Antonio Spurs @ Boston Celtics
+UID:401909456@nba-h2h-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Head-to-Head Contender Matchup: Denver Nuggets vs Philadelphia 76ers
 DTSTART:20261203T000000Z
 SUMMARY:🏀 Denver Nuggets @ Philadelphia 76ers
